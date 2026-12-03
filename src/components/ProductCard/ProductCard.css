@@ -1,0 +1,63 @@
+.game-card{
+    width: 18%;
+    background-color: var(--card-bg);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 1px solid var(--pink-accent);
+}
+
+.game-card .info{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 0 0 10px 10px;
+}
+
+.game-card > img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.game-card h6{
+    font-size: 20px;
+}
+
+.game-card .price{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.game-card .quantity{
+    color: var(--quantity-color);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.game-card button{
+    cursor: pointer;
+    border-radius: 5px;
+    border: 0;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 5px 0;
+    font-size: 20px;
+}
+
+.game-card .buy-button{
+    background-color: var(--button-color);
+    color: var(--card-bg);
+}
+
+.game-card .add-button{
+    border: 2px solid white;
+}
+
+.game-card .buy-button:disabled{
+    cursor: default;
+}
+
+.game-card .delete-button{
+    color: var(--pink-accent);
+}

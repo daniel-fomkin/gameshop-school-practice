@@ -1,0 +1,58 @@
+header nav{
+    background-color: var(--header-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+header nav .logo{
+    display: flex;
+    align-items: center;
+}
+
+header nav .logo h1{
+    font-size: 48px;
+    font-weight: 800;
+}
+
+header nav .logo img{
+    width: 8%;
+}
+
+header nav .info{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero{
+    background-image: url(/public/assets/images/retro_bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:right;
+    height: 30dvh;
+    padding: 20px 40px;
+}
+
+.hero .decor{
+    background-color: var(--button-color);
+    width: fit-content;
+    color: #1d0269;
+    font-weight: 900;
+    padding: 5px 10px;
+    font-size: 20px;
+    transform: skewX(-10deg)
+}
+
+.hero h2{
+    font-size: 62px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.hero h3{
+    font-size: 36px;
+    font-weight: 800;
+    font-style: italic;
+}
